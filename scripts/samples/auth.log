@@ -1,0 +1,11 @@
+May 12 10:14:20 kali sshd[1337]: Failed password for root from 10.0.0.5 port 50422 ssh2
+May 12 10:14:21 kali sshd[1337]: Failed password for root from 10.0.0.5 port 50424 ssh2
+May 12 10:14:22 kali sshd[1337]: Failed password for invalid user admin from 10.0.0.5 port 50488 ssh2
+May 12 10:14:23 kali sshd[1337]: Failed password for invalid user test from 10.0.0.5 port 50491 ssh2
+May 12 10:14:24 kali sshd[1337]: Failed password for root from 10.0.0.5 port 50501 ssh2
+May 12 10:14:25 kali sshd[1337]: Failed password for root from 10.0.0.5 port 50510 ssh2
+May 12 10:14:27 kali sshd[1337]: Accepted password for root from 10.0.0.5 port 50522 ssh2
+May 12 09:02:10 kali sshd[1200]: Failed password for invalid user oracle from 192.168.1.44 port 40122 ssh2
+May 12 09:05:11 kali sshd[1201]: Failed password for invalid user postgres from 192.168.1.44 port 40230 ssh2
+May 12 11:40:01 kali sshd[1500]: Accepted publickey for amad from 192.168.1.10 port 60122 ssh2
+May 12 03:30:00 kali CRON[999]: pam_unix(cron:session): session opened for user root
